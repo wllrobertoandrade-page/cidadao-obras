@@ -1,0 +1,41 @@
+{
+ "site": "obras",
+ "schema": "1.0.0",
+ "itens_json": "alias do conjunto principal (itens)",
+ "extraido_em": "2026-12-23",
+ "licenca": "CC BY 4.0 (atribuição: família Cidadão — wllandrade.page). Os dados-fonte são de órgãos públicos; confira sempre a fonte oficial linkada em cada registro antes de republicar número.",
+ "conjuntos": [
+  {
+   "nome": "itens",
+   "descricao": "Itens públicos de Obras paradas — a mesma base que alimenta os cards do site, com fonte oficial e data de conferência em cada registro.",
+   "registros": 292,
+   "campos": [
+    "id",
+    "titulo_simples",
+    "titulo_oficial",
+    "orgao",
+    "orgao_sigla",
+    "orgao_nome",
+    "orgao_original",
+    "esfera",
+    "cidade",
+    "uf",
+    "abrangencia",
+    "cidade_exibicao",
+    "tema",
+    "tema_original",
+    "ano",
+    "categoria",
+    "prazo_ou_data",
+    "valor_texto",
+    "situacao",
+    "resumo",
+    "fonte",
+    "url_oficial",
+    "data_conferencia",
+    "extra"
+   ]
+  }
+ ],
+ "fora_do_escopo": "textos integrais do Placar, dados de inscritos e e-mails de parlamentares; e-mail funcional de participacao publicado no card fica (canal oficial do orgao)"
+}
